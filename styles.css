@@ -13,7 +13,7 @@
 
 /* Default: hidden on larger screens */
 #menu {
-  display: none;
+  display: block;
 }
 
 /* Mobile responsiveness */
